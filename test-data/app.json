@@ -1,0 +1,6 @@
+{
+  "homelite": {
+    "entryPath": "/mv3/homelite",
+    "urlAfterLoginContains": "mv3"
+  }
+}

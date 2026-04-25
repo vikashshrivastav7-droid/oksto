@@ -1,0 +1,19 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.env
+.env.local
+*.log
+dist/
+.DS_Store
+Thumbs.db
+# Local secrets (copy from test-data/credentials.example.json)
+test-data/credentials.json
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
